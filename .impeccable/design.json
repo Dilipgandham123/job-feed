@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T06:41:48.166759+00:00",
+  "title": "Design System: Pehla Kadam",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Graphite"
+      },
+      "accent-dark": {
+        "role": "primary",
+        "displayName": "Graphite Hover"
+      },
+      "signal": {
+        "role": "primary",
+        "displayName": "Noticeboard Yellow"
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft Grey"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Fine Rule"
+      },
+      "control-line": {
+        "role": "neutral",
+        "displayName": "Control Rule"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper"
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas"
+      },
+      "note-ink": {
+        "role": "neutral",
+        "displayName": "Note Ink"
+      },
+      "note-rule": {
+        "role": "neutral",
+        "displayName": "Note Rule"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Condensed Display",
+        "purpose": "Locally hosted Barlow Condensed 600; uppercase introduction headline."
+      },
+      "display-mobile": {
+        "displayName": "Mobile Display",
+        "purpose": "Headline at viewport widths up to 680px."
+      },
+      "display-narrow": {
+        "displayName": "Narrow Display",
+        "purpose": "Headline at viewport widths up to 380px."
+      },
+      "body": {
+        "displayName": "UI and Body",
+        "purpose": "Locally hosted Public Sans variable; all UI and listing copy."
+      },
+      "metadata": {
+        "displayName": "Metadata",
+        "purpose": "Company, city, experience, sort labels, and explanatory details."
+      },
+      "caption": {
+        "displayName": "Small Metadata",
+        "purpose": "Dates and brand caption; mobile sort, demo label, and footer."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "title-color",
+        "value": "color 150ms ease-out",
+        "purpose": "Existing title-color transition; current hover feedback is a fine underline."
+      },
+      {
+        "name": "chip-state",
+        "value": "background-color 160ms ease-out, border-color 160ms ease-out",
+        "purpose": "Popular-role chip feedback."
+      },
+      {
+        "name": "disclosure",
+        "value": "transform 180ms ease-out",
+        "purpose": "Plus indicator rotates 45 degrees when expanded."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none !important; scroll-behavior: auto !important",
+        "purpose": "Applied to all elements and pseudo-elements when prefers-reduced-motion is reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop-max",
+        "value": "850px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "680px"
+      },
+      {
+        "name": "narrow-mobile-max",
+        "value": "380px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Reset an empty feed to all roles.",
+      "html": "<button class=\"ds-primary\">Show all roles</button>",
+      "css": ".ds-primary{font:600 .875rem var(--font-body,'Public Sans'),Arial,sans-serif;color:var(--paper,#fff);background:var(--accent,#202520);border:0;padding:13px 20px;border-radius:4px;min-height:44px;cursor:pointer}.ds-primary:hover{background:var(--accent-dark,#3b4437)}.ds-primary:focus-visible{outline:3px solid var(--accent,#202520);outline-offset:4px}.ds-primary:disabled{opacity:.6;cursor:wait}"
+    },
+    {
+      "name": "Clear Filters Button",
+      "kind": "button",
+      "refersTo": "button-clear",
+      "description": "Quiet inline reset beside the current filter summary.",
+      "html": "<button class=\"ds-clear\">Clear filters</button>",
+      "css": ".ds-clear{font:600 .875rem var(--font-body,'Public Sans'),Arial,sans-serif;color:var(--accent,#202520);background:transparent;border:0;min-height:44px;padding:4px;cursor:pointer}.ds-clear:hover{text-decoration:underline}.ds-clear:focus-visible{outline:3px solid var(--accent,#202520);outline-offset:4px}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Persistent question label and leading search icon.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-role\">What would you like to do?</label><div class=\"ds-input-wrap\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 4 4\"/></svg><input id=\"ds-role\" type=\"search\" placeholder=\"Search a role, e.g. analyst\"/></div></div>",
+      "css": ".ds-field{font-family:var(--font-body,'Public Sans'),Arial,sans-serif;color:var(--ink,#202520)}.ds-field label{display:block;margin-bottom:10px;font-size:.875rem;font-weight:600}.ds-input-wrap{position:relative}.ds-input-wrap svg{position:absolute;left:16px;top:17px;stroke:var(--muted,#596057);stroke-width:1.7;fill:none;pointer-events:none}.ds-field input{box-sizing:border-box;width:100%;min-height:54px;border:1px solid var(--control-line,#858d81);border-radius:4px;background:var(--paper,#fff);color:var(--ink,#202520);padding:12px 14px 12px 46px;font:inherit}.ds-field input::placeholder{color:var(--muted,#596057);opacity:1}.ds-field input:hover{border-color:var(--accent,#202520)}.ds-field input:focus-visible{outline:3px solid var(--accent,#202520);outline-offset:4px}.ds-field input:disabled{opacity:.6;cursor:wait}@media(max-width:680px){.ds-field label{font-size:.8125rem;margin-bottom:8px}}"
+    },
+    {
+      "name": "Role Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Toggle a popular title search; selected state uses aria-pressed.",
+      "html": "<button class=\"ds-chip\" aria-pressed=\"false\">Analyst</button>",
+      "css": ".ds-chip{font:.875rem var(--font-body,'Public Sans'),Arial,sans-serif;background:var(--paper,#fff);border:1px solid var(--control-line,#858d81);border-radius:4px;padding:8px 14px;min-height:40px;color:var(--muted,#596057);cursor:pointer;transition:background-color 160ms ease-out,border-color 160ms ease-out}.ds-chip:hover{background:var(--soft,#eceee8);color:var(--accent,#202520);border-color:var(--accent,#202520)}.ds-chip:focus-visible{outline:3px solid var(--accent,#202520);outline-offset:4px}.ds-chip:disabled{opacity:.6;cursor:wait}@media(max-width:680px){.ds-chip{min-height:44px;padding:8px 6px;font-size:.875rem}}@media(prefers-reduced-motion:reduce){.ds-chip{transition:none}}.ds-chip[aria-pressed=true]{background:var(--signal,#f1d54a);color:var(--ink,#202520);border-color:var(--ink,#202520)}"
+    },
+    {
+      "name": "Explanatory Note",
+      "kind": "card",
+      "refersTo": "note-panel",
+      "description": "Flat noticeboard-yellow support panel alongside or beneath the feed.",
+      "html": "<aside class=\"ds-note\"><span class=\"ds-note-icon\" aria-hidden=\"true\">✳</span><h2>New to the working world?</h2><p>You’re in the right place. Every role here accepts applicants with 0 or 1 years of experience.</p></aside>",
+      "css": ".ds-note{font-family:var(--font-body,'Public Sans'),Arial,sans-serif;background:var(--signal,#f1d54a);border-radius:6px;padding:26px;color:var(--ink,#202520)}.ds-note-icon{display:block;font-size:2rem;color:var(--accent,#202520);margin-bottom:16px}.ds-note h2{margin:0;font-size:1.25rem;line-height:1.4;font-weight:650;letter-spacing:-.025em}.ds-note p{font-size:.875rem;color:#454122;line-height:1.7;margin:14px 0 0}@media(max-width:850px){.ds-note{padding:22px}}@media(max-width:680px){.ds-note-icon{font-size:1.5rem;margin-bottom:12px}}"
+    },
+    {
+      "name": "Brand Navigation",
+      "kind": "nav",
+      "refersTo": "brand-navigation",
+      "description": "Understated linked wordmark with a supporting caption.",
+      "html": "<nav class=\"ds-navigation\" aria-label=\"Home\"><a class=\"ds-brand\" href=\"#\">Pehla Kadam<span>Small steps. New beginnings.</span></a><span class=\"ds-demo\">A fictional job board</span></nav>",
+      "css": ".ds-navigation{font-family:var(--font-body,'Public Sans'),Arial,sans-serif;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:92px;background:var(--paper,#fff);border-bottom:1px solid var(--line,#cdd1c9)}.ds-brand{color:var(--ink,#202520);text-decoration:none;font-size:1.125rem;font-weight:720;letter-spacing:-.02em}.ds-brand span{display:block;margin-top:3px;color:var(--muted,#596057);font-size:.75rem;font-weight:400;letter-spacing:0}.ds-demo{color:var(--muted,#596057);font-size:.8125rem}.ds-brand:focus-visible{outline:3px solid var(--accent,#202520);outline-offset:4px}@media(max-width:680px){.ds-navigation{min-height:78px}.ds-brand{font-size:1rem}.ds-demo{font-size:.75rem;max-width:68px;line-height:1.5;text-align:right}}"
+    },
+    {
+      "name": "Ruled Job Disclosure",
+      "kind": "custom",
+      "refersTo": "job-row",
+      "description": "Open listing row with a native disclosure and an inset detail surface.",
+      "html": "<details class=\"ds-job\"><summary><span class=\"ds-mark\" aria-hidden=\"true\">SC</span><span><span class=\"ds-company\">Sample Company</span><span class=\"ds-title\">Junior Analyst</span><span class=\"ds-meta\">Bengaluru <span class=\"ds-experience\">0–1 years</span></span></span><span class=\"ds-plus\" aria-hidden=\"true\">+</span></summary><div class=\"ds-detail\">This is fictional task data. The original sample link is not a live job application.</div></details>",
+      "css": ".ds-job{font-family:var(--font-body,'Public Sans'),Arial,sans-serif;color:var(--ink,#202520);border-bottom:1px solid var(--line,#cdd1c9)}.ds-job summary{display:grid;grid-template-columns:44px minmax(0,1fr) 24px;gap:16px;list-style:none;padding:25px 0;align-items:start;border-radius:6px;cursor:pointer}.ds-job summary::-webkit-details-marker{display:none}.ds-mark{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line,#cdd1c9);border-radius:4px;background:var(--paper,#fff);color:var(--ink,#202520);font-size:.875rem;font-weight:650}.ds-company{display:block;color:var(--muted,#596057);font-size:.8125rem;margin-bottom:6px}.ds-title{display:block;font-size:1.125rem;line-height:1.4;font-weight:600;overflow-wrap:anywhere;transition:color 150ms ease-out}.ds-meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:12px;color:var(--muted,#596057);font-size:.8125rem;line-height:1.5}.ds-experience{padding:3px 8px;border-radius:3px;background:var(--soft,#eceee8);color:var(--muted,#596057)}.ds-plus{display:grid;place-items:center;min-height:32px;color:var(--muted,#596057);font-size:1.25rem;transition:transform 180ms ease-out}.ds-job[open] .ds-plus{transform:rotate(45deg)}.ds-job summary:hover .ds-title{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.ds-job summary:focus-visible{outline:3px solid var(--accent,#202520);outline-offset:4px}.ds-detail{margin:0 0 24px 60px;border-radius:4px;padding:18px;background:var(--soft,#eceee8);color:var(--muted,#596057);font-size:.875rem;line-height:1.6}@media(max-width:680px){.ds-job summary{padding-block:22px;gap:12px;grid-template-columns:38px minmax(0,1fr) 20px}.ds-mark{width:38px;height:38px;font-size:.75rem}.ds-title{font-size:1.0625rem}.ds-detail{margin-left:0}}@media(prefers-reduced-motion:reduce){.ds-title,.ds-plus{transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Career-Centre Directory",
+    "overview": "Graphite, white, and noticeboard yellow give the directory a practical public-information character. A condensed uppercase Barlow Condensed headline supplies personality while Public Sans keeps controls and listings readable. Flat surfaces and open ruled rows preserve the desktop rail and mobile stack.",
+    "keyCharacteristics": [
+      "Condensed uppercase display with a yellow highlight",
+      "Public Sans controls and metadata",
+      "Small squared corners and consistent company marks",
+      "Fine rules and flat surfaces",
+      "Visible labels and keyboard focus"
+    ],
+    "rules": [
+      {
+        "name": "The Signal Rule",
+        "body": "Reserve yellow for the headline highlight, selected role searches, and the explanatory note; use graphite for ordinary actions.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Surface Rule",
+        "body": "Use tonal separation and rules for hierarchy, without adding raised cards to the directory.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve ruled rows and metadata hierarchy.",
+      "Do keep labels, native disclosures, visible focus, and wrapping text.",
+      "Do stack controls and support content on narrow screens."
+    ],
+    "donts": [
+      "Don't replace the directory with raised job cards.",
+      "Don't introduce cycling pastel company badges or pill-shaped controls.",
+      "Don't animate for users requesting reduced motion.",
+      "Don't present sample links as live applications."
+    ]
+  }
+}

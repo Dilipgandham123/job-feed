@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+node_modules/
+dist/
+.next/
+out/
+.vercel/
+.qa/
